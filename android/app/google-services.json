@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "143769480689",
+    "project_id": "your-book-b64f2",
+    "storage_bucket": "your-book-b64f2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143769480689:android:b8d4e69f3b9d8799186850",
+        "android_client_info": {
+          "package_name": "com.misk.yourbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4XPC0jZAtmtlfQe0IDrcHbObDwstSxXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
